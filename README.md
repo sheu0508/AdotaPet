@@ -159,3 +159,7 @@ Como trabalhos futuros, podem ser consideradas:
 * Melhorias no gerenciamento das adoções;
 * Inclusão de novas funcionalidades relacionadas ao acompanhamento pós-adoção.
 * 
+11. Integrantes
+
+- Matheus Fortes
+- Maria Kauanny
